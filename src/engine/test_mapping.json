@@ -1,0 +1,116 @@
+[
+  {
+    "SPDspec": "5ml",
+    "HISspec": "5ml",
+    "Category": "volume",
+    "Confidence": 1
+  },
+  {
+    "SPDspec": "10ml",
+    "HISspec": "10ml",
+    "Category": "volume",
+    "Confidence": 1
+  },
+  {
+    "SPDspec": "20ml",
+    "HISspec": "20ml",
+    "Category": "volume",
+    "Confidence": 1
+  },
+  {
+    "SPDspec": "50ml",
+    "HISspec": "50ml",
+    "Category": "volume",
+    "Confidence": 1
+  },
+  {
+    "SPDspec": "1ml",
+    "HISspec": "1ml",
+    "Category": "volume",
+    "Confidence": 1
+  },
+  {
+    "SPDspec": "2ml",
+    "HISspec": "2ml",
+    "Category": "volume",
+    "Confidence": 1
+  },
+  {
+    "SPDspec": "0.5mm",
+    "HISspec": "0.5mm",
+    "Category": "size",
+    "Confidence": 1
+  },
+  {
+    "SPDspec": "0.6mm",
+    "HISspec": "0.6mm",
+    "Category": "size",
+    "Confidence": 1
+  },
+  {
+    "SPDspec": "0.7mm",
+    "HISspec": "0.7mm",
+    "Category": "size",
+    "Confidence": 1
+  },
+  {
+    "SPDspec": "0.8mm",
+    "HISspec": "0.8mm",
+    "Category": "size",
+    "Confidence": 1
+  },
+  {
+    "SPDspec": "1.0mm",
+    "HISspec": "1.0mm",
+    "Category": "size",
+    "Confidence": 1
+  },
+  {
+    "SPDspec": "不锈钢",
+    "HISspec": "不锈钢",
+    "Category": "material",
+    "Confidence": 1
+  },
+  {
+    "SPDspec": "塑料",
+    "HISspec": "塑料",
+    "Category": "material",
+    "Confidence": 1
+  },
+  {
+    "SPDspec": "硅胶",
+    "HISspec": "硅胶",
+    "Category": "material",
+    "Confidence": 1
+  },
+  {
+    "SPDspec": "5mL",
+    "HISspec": "5ml",
+    "Category": "volume",
+    "Confidence": 0.95
+  },
+  {
+    "SPDspec": "10mL",
+    "HISspec": "10ml",
+    "Category": "volume",
+    "Confidence": 0.95
+  },
+  {
+    "SPDspec": "0.6毫米",
+    "HISspec": "0.6mm",
+    "Category": "size",
+    "Confidence": 0.95
+  },
+  {
+    "SPDspec": "5 毫升",
+    "HISspec": "5ml",
+    "Category": "volume",
+    "Confidence": 0.9
+  },
+  {
+    "SPDspec": "100ml",
+    "HISspec": "100ml",
+    "Category": "volume",
+    "Confidence": 1
+  }
+]
